@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Otto's Café - Coffee, Comfort & Community | Cape Town</title>
+    <meta name="description" content="Experience warm hospitality at Otto's Café in Cape Town. Known for delicious pasta, steaks, and quality coffee in a welcoming atmosphere. Book your table today." />
+    <meta name="author" content="Otto's Café" />
+    <meta name="keywords" content="Otto's Café, Cape Town restaurant, coffee, pasta, steaks, breakfast, comfort food, family dining, halaal" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:title" content="Otto's Café - Coffee, Comfort & Community | Cape Town" />
+    <meta property="og:description" content="Experience warm hospitality at Otto's Café in Cape Town. Known for delicious pasta, steaks, and quality coffee in a welcoming atmosphere." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://ottoscafe.co.za" />
+    <meta property="og:image" content="https://ottoscafe.co.za/og-image.jpg" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Otto's Café - Coffee, Comfort & Community" />
+    <meta name="twitter:description" content="Experience warm hospitality at Otto's Café in Cape Town. Known for delicious pasta, steaks, and quality coffee in a welcoming atmosphere." />
+    <meta name="twitter:image" content="https://ottoscafe.co.za/og-image.jpg" />
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://ottoscafe.co.za" />
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    
+  </head>
+
+  <body>
+    <!-- Navigation -->
+    <header class="navbar">
+      <nav class="nav-container">
+        <div class="nav-content">
+          <!-- Logo -->
+          <button class="logo" onclick="scrollToSection('hero')">
+            Otto's Café
+          </button>
+
+          <!-- Desktop Navigation -->
+          <div class="nav-desktop">
+            <button onclick="scrollToSection('hero')" class="nav-link">Home</button>
+            <button onclick="scrollToSection('about')" class="nav-link">About</button>
+            <button onclick="scrollToSection('menu')" class="nav-link">Menu</button>
+            <button onclick="scrollToSection('reviews')" class="nav-link">Reviews</button>
+            <button onclick="scrollToSection('contact')" class="nav-link">Contact</button>
+          </div>
+
+          <!-- Mobile Menu Toggle -->
+          <button class="mobile-toggle" onclick="toggleMobileMenu()" aria-label="Toggle menu">
+            <i data-lucide="menu" class="menu-icon"></i>
+            <i data-lucide="x" class="close-icon hidden"></i>
+          </button>
+        </div>
+
+        <!-- Mobile Navigation -->
+        <div id="mobile-menu" class="nav-mobile hidden">
+          <div class="nav-mobile-content">
+            <button onclick="scrollToSection('hero')" class="nav-mobile-link">Home</button>
+            <button onclick="scrollToSection('about')" class="nav-mobile-link">About</button>
+            <button onclick="scrollToSection('menu')" class="nav-mobile-link">Menu</button>
+            <button onclick="scrollToSection('reviews')" class="nav-mobile-link">Reviews</button>
+            <button onclick="scrollToSection('contact')" class="nav-mobile-link">Contact</button>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+      <div class="hero-content">
+        <h1 class="hero-title">Otto's Café</h1>
+        <p class="hero-subtitle">
+          Experience warm hospitality and delicious food at Cape Town's beloved neighborhood café
+        </p>
+        <button class="hero-btn" onclick="handleReservation()">
+          Book a Reservation
+        </button>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+      <div class="container">
+        <div class="about-content">
+          <h2 class="section-title">About Otto's Café</h2>
+          <div class="about-card">
+            <!-- Halal Badge -->
+            <div class="halal-badge">
+              <span class="halal-icon">🥘</span>
+              <span>Certified Halaal</span>
+            </div>
+
+            <p class="about-text">
+              Welcome to Otto's Café, a cherished gathering place in the heart of Cape Town. 
+              Nestled on Rokeby Road, our café has become a beloved destination for locals 
+              and visitors seeking exceptional food in a warm, inviting atmosphere.
+            </p>
+            <p class="about-text">
+              We're known for our hearty breakfasts, freshly baked goods, and quality coffee 
+              that brings the community together. From our signature pasta dishes to perfectly 
+              prepared steaks, every meal is crafted with care and passion. All our food is 
+              certified halaal, ensuring everyone can enjoy our delicious offerings.
+            </p>
+            <p class="about-text muted">
+              At Otto's, we believe great food and genuine hospitality create lasting memories. 
+              Join us for a dining experience that feels like home.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+      <div class="container">
+        <div class="menu-header">
+          <h2 class="section-title">Our Popular Menu</h2>
+          <p class="section-subtitle">
+            Discover our most loved dishes, crafted with fresh ingredients and served with care
+          </p>
+        </div>
+
+        <div class="menu-grid">
+          <!-- Cappuccino -->
+          <div class="menu-card">
+            <div class="menu-image">
+              <img src="src/assets/cappuccino.jpg" alt="Signature Cappuccino" />
+            </div>
+            <div class="menu-content">
+              <h3 class="menu-item-title">Signature Cappuccino</h3>
+              <p class="menu-item-desc">
+                Rich, aromatic coffee topped with perfectly steamed milk and a sprinkle of cocoa
+              </p>
+              <p class="menu-item-price">R 35</p>
+            </div>
+          </div>
+
+          <!-- Prawn Pasta -->
+          <div class="menu-card">
+            <div class="menu-image">
+              <img src="src/assets/prawn-pasta.jpg" alt="Cream Prawn Pasta" />
+            </div>
+            <div class="menu-content">
+              <h3 class="menu-item-title">Cream Prawn Pasta</h3>
+              <p class="menu-item-desc">
+                Fresh prawns in a creamy garlic sauce with al dente pasta and fresh herbs
+              </p>
+              <p class="menu-item-price">R 145</p>
+            </div>
+          </div>
+
+          <!-- Sirloin Steak -->
+          <div class="menu-card">
+            <div class="menu-image">
+              <img src="src/assets/sirloin-steak.jpg" alt="250g Sirloin Steak" />
+            </div>
+            <div class="menu-content">
+              <h3 class="menu-item-title">250g Sirloin Steak</h3>
+              <p class="menu-item-desc">
+                Tender sirloin grilled to perfection, served with seasonal vegetables and your choice of side
+              </p>
+              <p class="menu-item-price">R 165</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-cta">
+          <button class="menu-btn" onclick="handleMenuDownload()">
+            View Full Menu (PDF)
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="reviews">
+      <div class="container">
+        <div class="reviews-header">
+          <h2 class="section-title">What Our Guests Say</h2>
+          <p class="section-subtitle">
+            Read authentic reviews from our valued customers who've experienced the warmth of Otto's Café
+          </p>
+        </div>
+
+        <div class="reviews-grid">
+          <!-- Review 1 -->
+          <div class="review-card">
+            <div class="stars">
+              <i data-lucide="star" class="star filled"></i>
+              <i data-lucide="star" class="star filled"></i>
+              <i data-lucide="star" class="star filled"></i>
+              <i data-lucide="star" class="star filled"></i>
+              <i data-lucide="star" class="star filled"></i>
+            </div>
+            <p class="review-text">
+              "Their food is delicious and paired with the warm atmosphere, it's an intimate experience well enjoyed. The staff are friendly and the food even better. Highly recommend their pasta dishes!"
+            </p>
+            <p class="review-author">— Sarah M.</p>
+          </div>
+
+          <!-- Review 2 -->
+          <div class="review-card">
+            <div class="stars">
+              <i data-lucide="star" class="star filled"></i>
+              <i data-lucide="star" class="star filled"></i>
+              <i data-lucide="star" class="star filled"></i>
+              <i data-lucide="star" class="star filled"></i>
+              <i data-lucide="star" class="star filled"></i>
+            </div>
+            <p class="review-text">
+              "Had an awesome experience celebrating my daughter's birthday here. Beautiful ambience, amazing service, and super yummy food. Great selection to choose from."
+            </p>
+            <p class="review-author">— Zeriena T.</p>
+          </div>
+
+          <!-- Review 3 -->
+          <div class="review-card">
+            <div class="stars">
+              <i data-lucide="star" class="star filled"></i>
+              <i data-lucide="star" class="star filled"></i>
+              <i data-lucide="star" class="star filled"></i>
+              <i data-lucide="star" class="star filled"></i>
+              <i data-lucide="star" class="star filled"></i>
+            </div>
+            <p class="review-text">
+              "Very friendly waitress. Our steaks were exactly how we requested them to be. The cream prawn pasta was delicious. Reasonable prices and generous servings. Will definitely return!"
+            </p>
+            <p class="review-author">— Munira K.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <div class="contact-header">
+          <h2 class="section-title">Visit Us Today</h2>
+          <p class="section-subtitle">
+            Find us in the heart of Cape Town. We'd love to welcome you to Otto's Café
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Information -->
+          <div class="contact-info">
+            <!-- Address -->
+            <div class="contact-card">
+              <div class="contact-item">
+                <i data-lucide="map-pin" class="contact-icon"></i>
+                <div>
+                  <h3 class="contact-title">Address</h3>
+                  <p class="contact-text">
+                    1 Rokeby Rd<br />
+                    Cape Town, Western Cape<br />
+                    South Africa, 7770
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Phone -->
+            <div class="contact-card">
+              <div class="contact-item">
+                <i data-lucide="phone" class="contact-icon"></i>
+                <div>
+                  <h3 class="contact-title">Phone</h3>
+                  <a href="tel:+27784734989" class="contact-phone">
+                    +27 78 473 4989
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Opening Hours -->
+            <div class="contact-card">
+              <div class="contact-item">
+                <i data-lucide="clock" class="contact-icon"></i>
+                <div>
+                  <h3 class="contact-title">Opening Hours</h3>
+                  <div class="hours-list">
+                    <div class="hours-row">
+                      <span>Sunday</span>
+                      <span>9:00 AM - 9:00 PM</span>
+                    </div>
+                    <div class="hours-row">
+                      <span>Monday</span>
+                      <span>11:00 AM - 9:00 PM</span>
+                    </div>
+                    <div class="hours-row">
+                      <span>Tuesday</span>
+                      <span>11:00 AM - 9:00 PM</span>
+                    </div>
+                    <div class="hours-row">
+                      <span>Wednesday</span>
+                      <span>11:00 AM - 9:00 PM</span>
+                    </div>
+                    <div class="hours-row">
+                      <span>Thursday</span>
+                      <span>11:00 AM - 9:00 PM</span>
+                    </div>
+                    <div class="hours-row">
+                      <span>Friday</span>
+                      <span>2:30 PM - 9:00 PM</span>
+                    </div>
+                    <div class="hours-row">
+                      <span>Saturday</span>
+                      <span>9:00 AM - 9:00 PM</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Google Maps -->
+          <div class="map-container">
+            <div class="map-card">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3310.2629406194!2d18.421831!3d-33.924969!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1dcc677b4c5e7b3b%3A0x5c9b4c0a5e7d1e2f!2s1%20Rokeby%20Rd%2C%20Cape%20Town%2C%207700%2C%20South%20Africa!5e0!3m2!1sen!2s!4v1644567890123!5m2!1sen!2s"
+                width="100%"
+                height="100%"
+                style="border: 0; border-radius: 12px;"
+                allowfullscreen
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Otto's Café Location">
+              </iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-info">
+            <h3 class="footer-title">Otto's Café</h3>
+            <p class="footer-subtitle">
+              Coffee, Comfort & Community in Cape Town
+            </p>
+          </div>
+
+          <div class="footer-links">
+            <a
+              href="https://www.instagram.com/ottos_cafe/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="footer-link"
+              aria-label="Visit our Instagram"
+            >
+              <i data-lucide="instagram"></i>
+              <span>@ottos_cafe</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p class="footer-copyright">
+            © 2025 Otto's Café. All rights reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+    <script>
+      // Initialize Lucide icons
+      lucide.createIcons();
+    </script>
+  </body>
+</html>
